@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<PrecipitatorConfig>
+  <SQLite>
+    <DBFilePath>C:\ITRI\APPL\FineTek</DBFilePath>
+    <DBFileName>finetek.db</DBFileName>
+  </SQLite>
+  <MqttConnection>
+    <Host>127.0.0.1</Host>
+    <Port>1883</Port>
+    <Username>admin</Username>
+    <Password>admin</Password>
+    <MsgTopic>/FT-GW00/Modbus/Event</MsgTopic>
+    <Timeout>30</Timeout>
+  </MqttConnection>
+  <MqttPublish>
+    <GatewayName>FT-GW00</GatewayName>
+    <id>*</id>
+    <command>report</command>
+    <data_num>1</data_num>
+  </MqttPublish>
+  <ControlParameters>
+    <ControlFlag>1</ControlFlag>    <!--   1:True, 0:False    -->  
+    <ControlTopic>/FT-GW00/Modbus/Control_Req</ControlTopic>
+    <ControlRespFrom>/FineTekControlResponse</ControlRespFrom>  
+    <ControlObject>FT-M03.kW_tot</ControlObject>
+    <ControlObjectLimitValue>1.5</ControlObjectLimitValue>  
+    <PFC_INTERVAL_TIME>90</PFC_INTERVAL_TIME>
+    <PFC_ACTION_TIME>600</PFC_ACTION_TIME>
+    <ControlCounts>2</ControlCounts>
+    <ControlStrategy>2</ControlStrategy> <!--   1:Normal; 2:Mulit Group strategy-->
+  </ControlParameters>
+  <EventLog>
+    <LogFilePath>""</LogFilePath>
+    <LogFileName>""</LogFileName>
+  </EventLog>
+  <Queue>
+    <QueueNumber>10</QueueNumber>
+  </Queue>
+  <System>
+    <RunFlag>1</RunFlag>
+    <!--   1:True, 0:False  ==> Test Model         -->
+    <RuntOutput>0</RuntOutput>
+    <!--   1:True, 0:False  ==> Output all result  -->
+    <SleepTime>0.5</SleepTime>
+    <!--   unit:second        -->
+    <WriteCSV>1</WriteCSV>
+    <!--   1:True, 0:False    -->
+    <WriteToSQLite>1</WriteToSQLite>
+    <!--   1:True, 0:False    -->
+  </System>
+
+</PrecipitatorConfig>
+
+

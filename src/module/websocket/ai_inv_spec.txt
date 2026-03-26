@@ -1,0 +1,23 @@
+-- aidb.ai_inv_spec definition
+
+CREATE TABLE `ai_inv_spec` (
+  `DATA_NO` varchar(6) NOT NULL,
+  `DATA_SEQ` varchar(2) NOT NULL,
+  `SITE_NO` varchar(10) NOT NULL,
+  `SITEAREA_NO` varchar(2) NOT NULL,
+  `MATE_NO` varchar(5) NOT NULL,
+  `INV_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT1_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT2_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT3_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT4_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT5_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT6_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT7_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT8_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT9_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT10_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT11_SPEC` decimal(15,2) DEFAULT NULL,
+  `MPPT12_SPEC` decimal(15,2) DEFAULT NULL,
+  PRIMARY KEY (`DATA_NO`,`DATA_SEQ`,`MATE_NO`) USING BTREE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
